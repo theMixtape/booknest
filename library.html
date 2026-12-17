@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя бібліотека — BookNest</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-one">
+            <a class="logo" href="index.html">
+                <img src="images/logoheader.png" alt="BookNest Logo">
+                <span class="logo-text">Book<span class="logo-accent">Nest</span></span>
+            </a>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="library.html">Бібліотека</a></li>
+                    <li><a href="book.html">Книги</a></li>
+                    <li><a href="info/news.html">Новини</a></li>
+                </ul>
+            </nav>
+            <form class="search" onsubmit="return false">
+                <input type="text" placeholder="Пошук" aria-label="Пошук">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="7" cy="7" r="4.75"/>
+                    <path d="M10.5 10.5L14 14"/>
+                </svg>
+            </form>
+        </div>
+    </header>
+
+    <main class="library-page">
+        <h1>Моя бібліотека</h1>
+        <p class="library-count" id="library-count"></p>
+
+        <section class="add-book" id="add-book" aria-label="Додати свою книгу">
+            <form class="add-form" id="add-form">
+                <label class="field">
+                    <span>Назва *</span>
+                    <input type="text" name="bookTitle" required maxlength="120">
+                </label>
+                <label class="field">
+                    <span>Автор *</span>
+                    <input type="text" name="bookAuthor" required maxlength="80">
+                </label>
+                <label class="field">
+                    <span>Жанр</span>
+                    <input type="text" name="bookGenre" maxlength="40" placeholder="Наприклад, Фентезі">
+                </label>
+                <label class="field">
+                    <span>Кількість сторінок</span>
+                    <input type="number" name="bookPages" min="1" max="10000">
+                </label>
+                <label class="field field-wide">
+                    <span>Опис</span>
+                    <textarea name="bookDesc" rows="4" maxlength="2000"></textarea>
+                </label>
+                <label class="field field-wide">
+                    <span>Обкладинка</span>
+                    <input type="file" name="bookCover" accept="image/*">
+                </label>
+
+                <div class="field-wide add-actions">
+                    <button class="add-submit" type="submit">
+                        <svg class="icon-read" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 6.5C10.5 5.2 8.3 4.5 5.5 4.5H3.5V17.5H5.5C8.3 17.5 10.5 18.2 12 19.5C13.5 18.2 15.7 17.5 18.5 17.5H20.5V4.5H18.5C15.7 4.5 13.5 5.2 12 6.5Z"/>
+                            <path d="M12 6.5V19.5"/>
+                        </svg>
+                    Додати в бібліотеку</button>
+                    <span class="add-message" id="add-message"></span>
+                </div>
+            </form>
+        </section>
+
+        <div class="books-row" id="library-grid"></div>
+
+        <p class="library-empty" id="library-empty" hidden>
+            Бібліотека поки порожня. Відкрийте будь-яку книгу й натисніть «До бібліотеки»
+            або додайте свою книгу вище.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-one">
+            <div class="footer-top">
+                <ul class="footer-col">
+                    <li><a href="info/news.html">Новини</a></li>
+                    <li><a href="#">Правовласникам</a></li>
+                    <li><a href="#">Довідка для читача</a></li>
+                    <li><a href="#">Довідка для автора</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="#">Оплата</a></li>
+                    <li><a href="#">Про BookNest</a></li>
+                    <li><a href="#">Пошук користувачів</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="#">Технічна підтримка</a></li>
+                    <li><a href="#">На мобільну версію</a></li>
+                </ul>
+                <div class="footer-side">
+                    <div class="footer-apps">
+                        <a href="#" class="footer-btn">App Store</a>
+                        <a href="#" class="footer-btn">Google Play</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">in</a>
+                        <a href="#" aria-label="Telegram">t</a>
+                    </div>
+                    <p class="footer-note">
+                        Увага! Сайт може містити матеріали, не призначені для перегляду особами, які не досягли 18 років.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>© 2026 BookNest. Всі права захищено.</p>
+                    <p>Вул Пасічна, 13, Івано-Франківськ</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="info/privacy.html">Політика конфіденційності</a>
+                    <a href="info/terms.html">Загальні умови</a>
+                    <a href="info/rules.html">Правила публікації</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/library.js"></script>
+    <script src="js/search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logoheader.png">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-one">
+            <a class="logo" href="index.html">
+                <img src="images/logoheader.png" alt="BookNest Logo">
+                <span class="logo-text">Book<span class="logo-accent">Nest</span></span>
+            </a>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Бібліотека</a></li>
+                    <li><a href="about.html">Книги</a></li>
+                    <li><a href="info/news.html">Новини</a></li>
+                </ul>
+            </nav>
+            <form class="search" onsubmit="return false">
+                <input type="text" placeholder="Пошук" aria-label="Пошук">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="7" cy="7" r="4.75" />
+                    <path d="M10.5 10.5L14 14" />
+                </svg>
+            </form>
+        </div>
+    </header>
+
+    <main class="book-page" id="book-page"></main>
+
+     <footer class="footer">
+        <div class="footer-one">
+            <div class="footer-top">
+                <ul class="footer-col">
+                    <li><a href="info/news.html">Новини</a></li>
+                    <li><a href="info/rights.html">Правовласникам</a></li>
+                    <li><a href="info/reader-help.html">Довідка для читача</a></li>
+                    <li><a href="info/author-help.html">Довідка для автора</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="info/payment.html">Оплата</a></li>
+                    <li><a href="info/about.html">Про BookNest</a></li>
+                    <li><a href="info/user-search.html">Пошук користувачів</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="https://t.me/booknest_support_bot" target="_blank" rel="noopener">Технічна підтримка</a></li>
+                    <li><a href="#">На мобільну версію</a></li>
+                </ul>
+                <div class="footer-side">
+                    <div class="footer-apps">
+                        <a href="#" class="footer-btn">App Store</a>
+                        <a href="#" class="footer-btn">Google Play</a>
+                    </div>
+                    <p class="footer-note">
+                        Увага! Сайт може містити матеріали, не призначені для перегляду особами, які не досягли 18
+                        років.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>© 2026 BookNest. Всі права захищено.</p>
+                    <p>Вул Пасічна, 13, Івано-Франківськ</p>
+                </div>
+                <div class="footer-privacy">
+                    <a href="info/privacy.html">Політика конфіденційності</a>
+                    <a href="info/terms.html">Загальні умови</a>
+                    <a href="info/publication-rules.html">Правила публікації</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/book.js"></script>
+    <script src="js/search.js" defer></script>

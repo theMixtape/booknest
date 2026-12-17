@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logoheader.png">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-one">
+            <a class="logo" href="index.html">
+                <img src="images/logoheader.png" alt="BookNest Logo">
+                <span class="logo-text">Book<span class="logo-accent">Nest</span></span>
+            </a>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Бібліотека</a></li>
+                    <li><a href="library.html">Книги</a></li>
+                    <li><a href="info/news.html">Новини</a></li>
+                </ul>
+            </nav>
+            <form class="search" onsubmit="return false">
+                <input type="text" placeholder="Пошук" aria-label="Пошук">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="7" cy="7" r="4.75" />
+                    <path d="M10.5 10.5L14 14" />
+                </svg>
+            </form>
+        </div>
+    </header>
+
+    <section class="books">
+        <h2>ТОП в різних жанрах</h2>
+        <p class="books-sub">Підбірка популярних книг</p>
+        <div class="books-row" id="top-books"></div>
+    </section>
+
+    <section class="books">
+        <h2>Бестселери</h2>
+        <p class="books-sub">Платні книги різних жанрів</p>
+        <div class="books-row" id="bestsellers"></div>
+    </section>
+
+    <section class="books">
+        <h2>ТОП для вас</h2>
+        <p class="books-sub">Книги, які зараз читають найчастіше</p>
+        <div class="books-row" id="for-you"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-one">
+            <div class="footer-top">
+                <ul class="footer-col">
+                    <li><a href="info/news.html">Новини</a></li>
+                    <li><a href="info/rights.html">Правовласникам</a></li>
+                    <li><a href="info/reader-help.html">Довідка для читача</a></li>
+                    <li><a href="info/author-help.html">Довідка для автора</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="info/payment.html">Оплата</a></li>
+                    <li><a href="info/about.html">Про BookNest</a></li>
+                    <li><a href="info/user-search.html">Пошук користувачів</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="https://t.me/booknest_support_bot" target="_blank" rel="noopener">Технічна
+                            підтримка</a></li>
+                    <li><a href="#">На мобільну версію</a></li>
+                </ul>
+                <div class="footer-side">
+                    <div class="footer-apps">
+                        <a href="#" class="footer-btn">App Store</a>
+                        <a href="#" class="footer-btn">Google Play</a>
+                    </div>
+                    <p class="footer-note">
+                        Увага! Сайт може містити матеріали, не призначені для перегляду особами, які не досягли 18
+                        років.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>© 2026 BookNest. Всі права захищено.</p>
+                    <p>Вул Пасічна, 13, Івано-Франківськ</p>
+                </div>
+                <div class="footer-privacy">
+                    <a href="info/privacy.html">Політика конфіденційності</a>
+                    <a href="info/terms.html">Загальні умови</a>
+                    <a href="info/publication-rules.html">Правила публікації</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="storage-banner" class="storage-banner" hidden>
+        <div class="storage-banner__content">
+            <h3 class="storage-banner__title">
+                Сайт використовує <strong>Cookie</strong> та <strong>localStorage</strong>
+            </h3>
+            <p class="storage-banner__text">
+                Обробка даних здійснюється відповідно до
+                <a href="/privacy" class="storage-banner__link">Політики конфіденційності</a>.
+            </p>
+            <p class="storage-banner__text">
+                Продовжуючи користуватися сайтом, ви погоджуєтеся з використанням cookie та локального сховища.
+                <a href="/privacy#localstorage" class="storage-banner__link">Детальніше про загальні умови</a>.
+            </p>
+        </div>
+
+        <button id="storage-accept" class="storage-banner__btn" type="button">
+            Прийняти
+        </button>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/search.js" defer></script>
+</body>
+
+</html>

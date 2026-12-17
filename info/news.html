@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини — BookNest</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-one">
+            <a class="logo" href="../index.html">
+                <img src="../images/logoheader.png" alt="BookNest Logo">
+                <span class="logo-text">Book<span class="logo-accent">Nest</span></span>
+            </a>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Бібліотека</a></li>
+                    <li><a href="../library.html">Книги</a></li>
+                    <li><a href="news.html">Новини</a></li>
+                </ul>
+            </nav>
+            <form class="search" onsubmit="return false">
+                <input type="text" placeholder="Пошук" aria-label="Пошук">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="7" cy="7" r="4.75" />
+                    <path d="M10.5 10.5L14 14" />
+                </svg>
+            </form>
+        </div>
+    </header>
+
+    <main class="news-page">
+        <h1>Новини</h1>
+        <p class="books-sub">Що нового у світі книг BookNest</p>
+
+        <div class="news-grid">
+            <article class="news-card">
+                <img src="../images/news/1.jpeg" alt="Новинка від Оксани Верес">
+                <div class="news-body">
+                    <span class="news-date">12 грудня 2026</span>
+                    <h2>«Туман над Прутом»: нова повість Оксани Верес</h2>
+                    <p>Авторка карпатського детективу презентувала нову книгу. Перші глави вже доступні для читання, а
+                        повний текст з'явиться до Нового року.</p>
+                    <a class="news-link" href="#">Читати далі</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="../images/news/2.jpeg" alt="Конкурс осінніх історій">
+                <div class="news-body">
+                    <span class="news-date">8 грудня 2026</span>
+                    <h2>Названо переможців конкурсу «Зимові історії»</h2>
+                    <p>Журі обрало три кращі оповідання з понад двохсот робіт. Переможці отримають публікацію у збірці
+                        та приз від платформи.</p>
+                    <a class="news-link" href="#">Читати далі</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="../images/news/3.jpeg" alt="Фантастика Андрія Лісового">
+                <div class="news-body">
+                    <span class="news-date">3 грудня 2026</span>
+                    <h2>Андрій Лісовий завершує трилогію «Хроніки Тихого моря»</h2>
+                    <p>Фінальна книга циклу вийде у січні. Автор розповів, що останній том змінить уявлення читачів про
+                        головних героїв.</p>
+                    <a class="news-link" href="#">Читати далі</a>
+                </div>
+            </article>
+        </div>
+    </main>
+<script src="../js/search.js" defer></script>
+</body>
+
+</html>
