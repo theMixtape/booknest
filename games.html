@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ігри — BookNest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logoheader.png">
+</head>
+<body>
+    <header class="header">
+        <div class="header-one">
+            <a class="logo" href="index.html">
+                <img src="images/logoheader.png" alt="BookNest Logo">
+                <span class="logo-text">Book<span class="logo-accent">Nest</span></span>
+            </a>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Книги</a></li>
+                    <li><a href="library.html">Моя бібліотека</a></li>
+                    <li><a href="info/news.html">Новини</a></li>
+                </ul>
+            </nav>
+            <form class="search" onsubmit="return false">
+                <input type="text" placeholder="Пошук" aria-label="Пошук">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="7" cy="7" r="4.75"/>
+                    <path d="M10.5 10.5L14 14"/>
+                </svg>
+            </form>
+        </div>
+    </header>
+
+    <main class="games-page">
+        <h1>Ігри BookNest</h1>
+        <p class="games-intro">Трохи розваг між читанням. Обирай гру та випробуй себе!</p>
+
+        <section class="game-card" id="defuse-bomb">
+            <h2>Розмінування бомби</h2>
+            <p>Натисни кнопку, щоб знешкодити бомбу. Маєш лише 5 секунд!</p>
+            <div class="game-controls">
+                <p class="bomb-timer" id="bomb-timer" aria-live="polite">5 секунд</p>
+                <button class="game-button" id="defuse-button" type="button">Знешкодити бомбу</button>
+                <button class="game-button game-button-secondary" id="bomb-reset" type="button" hidden>Спробувати ще раз</button>
+            </div>
+            <p class="game-status" id="bomb-status" aria-live="polite">Час пішов!</p>
+        </section>
+
+        <section class="game-card" id="guess-number">
+            <h2>Вгадай число</h2>
+            <p>Я загадав число від 1 до 100. Спробуй знайти його!</p>
+            <form class="game-form" id="number-form">
+                <label for="number-guess">Твоє число</label>
+                <div class="game-controls">
+                    <input id="number-guess" type="number" min="1" max="100" required>
+                    <button class="game-button" type="submit">Перевірити</button>
+                    <button class="game-button game-button-secondary" id="number-reset" type="button">Заново</button>
+                </div>
+            </form>
+            <p class="game-status" id="number-status" aria-live="polite">Введи число, щоб почати.</p>
+        </section>
+
+        <section class="game-card" id="clicker">
+            <h2>Клікер за 10 секунд</h2>
+            <p>Натисни кнопку 30 разів, поки не закінчився час!</p>
+            <div class="game-controls">
+                <p class="bomb-timer" id="clicker-timer">10 секунд</p>
+                <button class="game-button" id="clicker-start" type="button">Почати гру</button>
+                <button class="game-button" id="clicker-button" type="button" disabled>Клікай!</button>
+                <button class="game-button game-button-secondary" id="clicker-reset" type="button" hidden>Спробувати ще раз</button>
+            </div>
+            <p class="clicker-count" id="clicker-count">Кліків: 0 / 30</p>
+            <p class="game-status" id="clicker-status" aria-live="polite">Готовий? Натисни «Почати гру».</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-one">
+            <div class="footer-top">
+                <ul class="footer-col">
+                    <li><a href="index.html">Каталог книг</a></li>
+                    <li><a href="library.html">Моя бібліотека</a></li>
+                    <li><a href="info/news.html">Новини</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="info/about.html">Про BookNest</a></li>
+                    <li><a href="info/reader-help.html">Довідка для читача</a></li>
+                    <li><a href="info/author-help.html">Довідка для автора</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li><a href="info/rights.html">Правовласникам</a></li>
+                    <li><a href="info/payment.html">Оплата</a></li>
+                    <li><a href="info/user-search.html">Пошук користувачів</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li class="footer-heading">Ігри</li>
+                    <li><a href="#guess-number">Вгадай число</a></li>
+                    <li><a href="#defuse-bomb">Розмінування бомби</a></li>
+                    <li><a href="#clicker">Клікер за 10 секунд</a></li>
+                </ul>
+                <div class="footer-side">
+                    <p class="footer-note">BookNest — читай, грай і знаходь улюблені історії.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>© 2026 BookNest. Всі права захищено.</p>
+                    <p>Вул Пасічна, 13, Івано-Франківськ</p>
+                </div>
+                <div class="footer-privacy">
+                    <a href="info/privacy.html">Політика конфіденційності</a>
+                    <a href="info/terms.html">Загальні умови</a>
+                    <a href="info/publication-rules.html">Правила публікації</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/games.js"></script>
+    <script src="js/search.js" defer></script>
+</body>
+</html>

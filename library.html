@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Моя бібліотека — BookNest</title>
-    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="icon" type="image/png" href="images/logoheader.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,8 +16,8 @@
             </a>
             <nav class="nav-bar">
                 <ul>
-                    <li><a href="library.html">Бібліотека</a></li>
-                    <li><a href="book.html">Книги</a></li>
+                    <li><a href="index.html">Книги</a></li>
+                    <li><a href="library.html">Моя бібліотека</a></li>
                     <li><a href="info/news.html">Новини</a></li>
                 </ul>
             </nav>
@@ -68,7 +68,8 @@
                             <path d="M12 6.5C10.5 5.2 8.3 4.5 5.5 4.5H3.5V17.5H5.5C8.3 17.5 10.5 18.2 12 19.5C13.5 18.2 15.7 17.5 18.5 17.5H20.5V4.5H18.5C15.7 4.5 13.5 5.2 12 6.5Z"/>
                             <path d="M12 6.5V19.5"/>
                         </svg>
-                    Додати в бібліотеку</button>
+                        <span>Додати в бібліотеку</span>
+                    </button>
                     <span class="add-message" id="add-message"></span>
                 </div>
             </form>
@@ -81,6 +82,41 @@
             або додайте свою книгу вище.
         </p>
     </main>
+
+    <dialog class="edit-dialog" id="edit-dialog">
+        <form class="add-form" id="edit-form">
+            <h2 class="edit-title field-wide">Редагувати книгу</h2>
+            <label class="field">
+                <span>Назва *</span>
+                <input type="text" name="bookTitle" required maxlength="120">
+            </label>
+            <label class="field">
+                <span>Автор *</span>
+                <input type="text" name="bookAuthor" required maxlength="80">
+            </label>
+            <label class="field">
+                <span>Жанр</span>
+                <input type="text" name="bookGenre" maxlength="40">
+            </label>
+            <label class="field">
+                <span>Кількість сторінок</span>
+                <input type="number" name="bookPages" min="1" max="10000">
+            </label>
+            <label class="field field-wide">
+                <span>Опис</span>
+                <textarea name="bookDesc" rows="4" maxlength="2000"></textarea>
+            </label>
+            <label class="field field-wide">
+                <span>Нова обкладинка (необов’язково)</span>
+                <input type="file" name="bookCover" accept="image/*">
+            </label>
+            <p class="edit-message field-wide" id="edit-message" aria-live="polite"></p>
+            <div class="field-wide add-actions">
+                <button class="add-submit" type="submit">Зберегти</button>
+                <button class="game-button game-button-secondary" id="edit-cancel" type="button">Скасувати</button>
+            </div>
+        </form>
+    </dialog>
 
     <footer class="footer">
         <div class="footer-one">
@@ -99,6 +135,12 @@
                 <ul class="footer-col">
                     <li><a href="#">Технічна підтримка</a></li>
                     <li><a href="#">На мобільну версію</a></li>
+                </ul>
+                <ul class="footer-col">
+                    <li class="footer-heading">Ігри</li>
+                    <li><a href="games.html#guess-number">Вгадай число</a></li>
+                    <li><a href="games.html#defuse-bomb">Розмінування бомби</a></li>
+                    <li><a href="games.html#clicker">Клікер за 10 секунд</a></li>
                 </ul>
                 <div class="footer-side">
                     <div class="footer-apps">
